@@ -1,6 +1,7 @@
 import './App.css'
 import Navbar from './components/header/Navbar'
 import { useState } from 'react';
+import Products from './components/views/Products';
 
 
 
@@ -19,6 +20,7 @@ function App() {
       <h1>Count: {count}</h1>
       <button onClick={incCount}>Increment</button>
       <button onClick={decCount}>Decrement</button>
+      <Products />
     </div>
   )
 }
